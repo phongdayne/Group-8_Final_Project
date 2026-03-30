@@ -1,0 +1,12 @@
+node_modules/
+.env
+.DS_Store
+__MACOSX/
+dist/
+build/
+coverage/
+*.log
+frontend/node_modules/
+movie-backend/node_modules/
+frontend/.env
+movie-backend/.env
