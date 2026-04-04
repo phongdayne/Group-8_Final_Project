@@ -3,6 +3,10 @@ You can find the final report for this project here:
 - [Final Report - FilmFriend Project](./Group%208_Final%20Report.pdf)
 # 🎬 Movie Streaming Platform - Group 8 Final Project
 
+## Demo Video
+![Video Thumbnail](https://img.youtube.com/vi/YEBq8SJjnp4/0.jpg)
+[Watch the video on YouTube](https://youtu.be/YEBq8SJjnp4)
+
 ## 👥 Team Members
 - Lê Trần Ngọc Phong - 2280602358
 - Nguyễn Đình Tiến - 2180608322
