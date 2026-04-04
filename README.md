@@ -1,3 +1,5 @@
+Link Video:
+Final Report: 
 # 🎬 Movie Streaming Platform - Group 8 Final Project
 
 ## 👥 Team Members
