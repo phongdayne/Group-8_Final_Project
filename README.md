@@ -1,6 +1,6 @@
 ## Final Report
 You can find the final report for this project here:
-- [Final Report - FilmFriend Project](./Group%208_Final%20Project.pdf)
+- [Final Report - FilmFriend Project](./Group 8_Final Report.pdf)
 # 🎬 Movie Streaming Platform - Group 8 Final Project
 
 ## 👥 Team Members
